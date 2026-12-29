@@ -1,0 +1,5 @@
+.env
+*.json
+*.json.tmp
+__pycache__/
+.venv/
